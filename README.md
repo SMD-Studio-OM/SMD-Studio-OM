@@ -77,10 +77,31 @@ Exploring Phaser for interactive browser games.
 
 ---
 
+
+
+
+## Contact & Collaboration
+
 <div align="center">
 
-### BUILD · DESIGN · INNOVATE
+**Open to freelance projects and creative collaborations.**
 
-**© 2026 SMD | Software Master Design**
+Web & App Development · Game Development
+
+UI/UX Design · AI & Automation
+
+[![GitHub](https://img.shields.io/badge/GitHub-SMD--Studio--OM-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SMD-Studio-OM)
 
 </div>
+
+---
+
+<div align="center">
+<div align="center">
+
+<h3>BUILD · DESIGN · INNOVATE</h3>
+
+© 2026 SMD | Software Master Design
+
+</div>
+
