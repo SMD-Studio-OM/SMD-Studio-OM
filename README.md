@@ -7,7 +7,6 @@
 </div>
 
 ---
----
 
 ## About SMD
 
@@ -23,6 +22,30 @@ SMD is an independent digital development brand focused on creating modern, inno
 | UI/UX Design | Digital Interfaces |
 | AI & Automation | Intelligent Solutions |
 | IT Solutions | Technology & Technical Support |
+
+## Technologies & Tools
+
+### Web Development
+
+![Web Development](https://skillicons.dev/icons?i=html,css,js,python&theme=dark)
+
+### Game Development & 3D
+
+![Game Development](https://skillicons.dev/icons?i=godot,blender&theme=dark)
+
+Exploring Phaser for interactive browser games.
+
+### Design & Development Tools
+
+![Development Tools](https://skillicons.dev/icons?i=figma,git,github,vscode&theme=dark)
+
+### AI & Automation
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-2563EB?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-111827?style=for-the-badge)
+
+---
 
 ## Development Principles
 
