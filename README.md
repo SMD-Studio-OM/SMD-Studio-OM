@@ -47,6 +47,18 @@ Exploring Phaser for interactive browser games.
 
 ---
 
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=SMD-Studio-OM&theme=github-dark-blue&hide_border=true" width="95%" alt="GitHub Activity">
+
+</div>
+
+---
+
+
 ## Development Principles
 
 - Quality over speed
