@@ -1,19 +1,12 @@
-
 <div align="center">
 
-<img src="https://github.com/SMD-Studio-OM.png" width="140" alt="SMD Logo">
-
-# SMD
-### SOFTWARE MASTER DESIGN
-
-**Independent Developer & Digital Creator**
-
-*Build. Design. Innovate.*
+<img src="SMD%20PANER.png" width="100%" alt="SMD Studio Banner">
 
 📍 Sultanate of Oman 🇴🇲
 
 </div>
 
+---
 ---
 
 ## About SMD
