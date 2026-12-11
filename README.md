@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="SMD%20PANER.png" width="100%" alt="SMD Studio Banner">
+<img src="SMD%20PANER.png.png" width="100%" alt="SMD Studio Banner">
 
 📍 Sultanate of Oman 🇴🇲
 
